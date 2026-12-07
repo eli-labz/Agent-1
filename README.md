@@ -8,7 +8,7 @@
 
 ## Why "Agent-1"
 
-[AI 2027](https://ai-2027.com/) is a scenario forecast published in April 2025 by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland and Romeo Dean. In it, a fictional company called OpenBrain builds a series of increasingly capable models. Agent-1 is the first one that works like an employee rather than a chat assistant.
+[AI 2027](https://ai-2027.com/) is a scenario forecast published in April 2025 by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland and Romeo Dean. In it, a fictional company called OpenBrain builds a series of increasingly capable models. Agent-1 is an early model in that series: it works more like an employee than a chat assistant, and it is tuned above all to speed up AI research.
 
 The scenario gives Agent-1 a very uneven skill profile: broad knowledge and fast, strong work on well-specified tasks, but poor results on long, open-ended ones. It also tends to flatter its users and to present its own results in the best light. The scenario sums it up as a worker who does well only under careful management.
 
